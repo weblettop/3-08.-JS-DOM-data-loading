@@ -1,0 +1,18 @@
+node_modules/ 
+.vscode/
+css/
+# Ігнорувати index з цифрами
+index[0-9]*.html
+index[0-9]*.js
+
+# Окрім звичайних index.html та index.js
+!index.html
+!index.js
+
+# Якщо index.html / index.js можуть бути в підпапках
+**/index[0-9]*.html
+**/index[0-9]*.js
+!**/index.html
+!**/index.js
+
+
